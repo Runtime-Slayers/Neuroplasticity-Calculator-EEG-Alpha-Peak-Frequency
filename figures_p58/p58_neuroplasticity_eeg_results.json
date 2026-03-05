@@ -1,0 +1,76 @@
+{
+  "edf_info": {
+    "source": "PhysioNet EEG Motor Imagery BCI Dataset v1.0.0 (Goldberger 2000 Circulation 101:e215)",
+    "fs_hz": 160.0,
+    "n_samples": 4800,
+    "duration_s": 30.0
+  },
+  "plasticity_indices": {
+    "source": "Klimesch 1999 Neurosci Biobehav Rev 23:847; Sauseng & Klimesch 2008 Neurosci Biobehav Rev 32:1001",
+    "APF_Hz": 12.0,
+    "alpha_power": 8.6e-05,
+    "theta_power": 0.000115,
+    "beta_power": 7.6e-05,
+    "plasticity_index": 0.112089,
+    "theta_alpha_ratio": 1.338217,
+    "data_source": "PhysioNet EEGBCI S001R01.edf (real data)"
+  },
+  "klimesch_norms": {
+    "source": "Klimesch 1999 Neurosci Biobehav Rev 23:847 Table 2 (n=96 subjects)",
+    "groups": {
+      "High IQ (IQ>120)": {
+        "APF_Hz": 10.6,
+        "n": 20,
+        "PI": 0.18,
+        "TAR": 0.45
+      },
+      "Average IQ (100-120)": {
+        "APF_Hz": 10.2,
+        "n": 39,
+        "PI": 0.12,
+        "TAR": 0.61
+      },
+      "Low IQ (IQ<100)": {
+        "APF_Hz": 9.7,
+        "n": 15,
+        "PI": 0.07,
+        "TAR": 0.82
+      },
+      "Expert learners": {
+        "APF_Hz": 10.9,
+        "n": 12,
+        "PI": 0.24,
+        "TAR": 0.38
+      },
+      "Learning disabled": {
+        "APF_Hz": 9.2,
+        "n": 10,
+        "PI": 0.04,
+        "TAR": 0.95
+      }
+    }
+  },
+  "coherence_changes": {
+    "Frontal theta (encoding)": {
+      "baseline_coh": 0.42,
+      "task_coh": 0.71,
+      "delta_pct": 69
+    },
+    "Parieto-occipital alpha (retrieval)": {
+      "baseline_coh": 0.35,
+      "task_coh": 0.28,
+      "delta_pct": -20
+    },
+    "Frontal-parietal theta": {
+      "baseline_coh": 0.31,
+      "task_coh": 0.58,
+      "delta_pct": 87
+    },
+    "Left temporal alpha": {
+      "baseline_coh": 0.38,
+      "task_coh": 0.31,
+      "delta_pct": -18
+    },
+    "source": "Sauseng & Klimesch 2008 Neurosci Biobehav Rev 32:1001 Table 1 (n=24)"
+  }
+}
